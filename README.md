@@ -102,3 +102,20 @@ This is an academic project. Suggestions and improvements are welcome.
 
 ## 📜 License
 This project is for educational purposes only.
+
+---
+
+## 👤 Instructor
+Panigrahi Srikanth  
+GitHub: https://github.com/srikanth5  
+
+---
+
+## 👤 Authors
+**PANDRE DURGA PRASAD**  
+GitHub: https://github.com/DurgaPrasad127  
+
+**CHEDE NIKHIL RAINA**  
+GitHub: https://github.com/nikhilraina23  
+
+---
